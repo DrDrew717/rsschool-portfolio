@@ -1,0 +1,83 @@
+:root {
+  --bg-dark: #222222;
+  --bg-light: #ffffff;
+
+  --font-dark: #222222;
+  --font-light: #ffffff;
+
+  --font-section-header: ;
+  --font-navi: 400 16px Oswald;
+}
+
+* {
+  box-sizing: border-box;
+  border: 0.1px solid red;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  /*font: var(--font-text);*/
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol,
+li {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  padding: 0;
+  margin: 0;
+}
+
+.section-dark {
+  background-color: var(--bg-dark);
+}
+
+.section-white {
+  background-color: var(--bg-light);
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heart-icon {
+  margin: 20px;
+}
+
+.navi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navi-item {
+  padding: 0 20px;
+  font: var(--font-navi);
+  color: var(--font-light);
+  text-transform: uppercase;
+}
