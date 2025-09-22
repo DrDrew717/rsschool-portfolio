@@ -4,9 +4,11 @@
 
   --font-dark: #222222;
   --font-light: #ffffff;
+  --font-hover: #ff3c3c;
 
   --font-section-header: ;
   --font-navi: 400 16px Oswald;
+  --font-instagram: 400 16px Orbit;
 }
 
 * {
@@ -80,4 +82,41 @@ p {
   font: var(--font-navi);
   color: var(--font-light);
   text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.navi-item:hover {
+  color: var(--font-hover);
+}
+
+
+
+/* Footer */
+
+.sm-section {
+  padding: 20px;
+}
+
+.sm-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+}
+
+.sm-item {
+  padding: 0 20px;
+  font: var(--font-navi);
+  color: var(--font-light);
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.sm-item:hover {
+  color: var(--font-hover);
+}
+
+.instagram {
+  font: var(--font-instagram);
+  opacity: 60%;
 }
