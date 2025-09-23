@@ -110,7 +110,75 @@ p {
   color: var(--font-red);
 }
 
+/* Hero */
+
+
+
+/* About */
+
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 40px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.about-box {
+  max-width: 440px;
+  flex: 1;
+}
+
+.about-picture {
+  width: 100%;
+  padding-bottom: 38px;
+}
+
+.about-mid-picture {
+  max-width: 100%;
+  padding-top: 40px;
+}
+
+.about-header {
+  line-height: 35px;
+  padding: 0 0 14px;
+}
+
+.about-text {
+  line-height: 24px;
+}
+
+/* Portfolio */
+
+.portfolio-container {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.portfolio-header-box {
+  max-width: 360px;
+}
+
+.portfolio-header {
+  line-height: 40px;
+  padding: 0 0 13px;
+}
+
+.portfolio-text {
+  line-height: 24px;
+  padding-bottom: 40px;
+}
+
+.slider-container {
+  height: 654px;
+}
+
 /* Pricing */
+
+.pricing-container {
+  padding-left: 20px;
+  padding-right: 20px;
+}
 
 .packages-container {
   display: flex;
