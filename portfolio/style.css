@@ -1,19 +1,22 @@
 :root {
   --bg-dark: #222222;
   --bg-light: #ffffff;
+  --bg-red: #ff3c3c;
 
   --font-dark: #222222;
   --font-light: #ffffff;
-  --font-hover: #ff3c3c;
+  --font-red: #ff3c3c;
 
-  --font-section-header: ;
+  --font-section-header: 400 32px Oswald;
+  --font-section-subheader: 400 20px Oswald;
   --font-navi: 400 16px Oswald;
   --font-instagram: 400 16px Orbit;
+  --font-text: 400 16px Mulish;
 }
 
 * {
   box-sizing: border-box;
-  border: 0.1px solid red;
+  border: 0px solid red;
 }
 
 html {
@@ -42,21 +45,38 @@ h1,
 h2,
 h3,
 p {
-  padding: 0;
-  margin: 0;
+  padding: 0 0 0 0;
+  margin: 0 0 0 0;
+}
+
+h2 {
+  font: var(--font-section-header);
+  text-transform: uppercase;
+}
+
+h3 {
+  font: var(--font-section-subheader);
+  text-transform: uppercase;
+}
+
+p {
+  font: var(--font-text);
 }
 
 .section-dark {
+  color: var(--font-light);
   background-color: var(--bg-dark);
 }
 
 .section-white {
+  color: var(--font-dark);
   background-color: var(--bg-light);
 }
 
 .container {
   max-width: 1440px;
   margin: 0 auto;
+  padding: 60px 0;
 }
 
 /* Header */
@@ -65,6 +85,7 @@ p {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 0 0 0 0;
 }
 
 .heart-icon {
@@ -86,12 +107,110 @@ p {
 }
 
 .navi-item:hover {
-  color: var(--font-hover);
+  color: var(--font-red);
 }
 
+/* Pricing */
 
+.packages-container {
+  display: flex;
+  justify-content: space-between;
+}
 
-/* Footer */
+.package-box {
+  width: 25%;
+  max-width: 320px;
+  height: 500px;
+  border: 1px solid var(--bg-dark);
+  padding: 24px;
+}
+
+/* FAQ */
+
+.faq-container {
+  display: flex;
+  column-gap: 40px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.faq-header-box {
+  width: 50%;
+}
+
+.faq-content-box {
+  width: 50%;
+}
+
+.faq-header {
+  line-height: 40px;
+  padding: 0 0 12px 0;
+}
+
+/* Higher-footer */
+
+.signup-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 20px;
+  padding: 40px 20px 20px 20px;
+}
+
+.signup-header {
+  font: var(--font-section-subheader);
+  text-transform: uppercase;
+  color: var(--font-dark);
+}
+
+.signup-form {
+  display: flex;
+  justify-content: center;
+  column-gap: 8px;
+  width: 100%;
+}
+
+.label {
+  width: 100%;
+  max-width: 380px;
+}
+
+.signup-input {
+  height: 60px;
+  width: 100%;
+  max-width: 380px;
+  font: var(--font-navi);
+  text-transform: uppercase;
+  border: 1px solid var(--bg-dark);
+  padding: 18px 12px;
+  outline: none;
+  transition: border 0.3s ease
+}
+
+.signup-input:hover,
+.signup-input:focus {
+  border: 1px solid var(--bg-red);
+}
+
+.book-button {
+  height: 60px;
+  width: 100%;
+  max-width: 200px;
+  font: var(--font-navi);
+  text-transform: uppercase;
+  color: var(--font-light);
+  background-color: var(--bg-dark);
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.book-button:hover {
+  color: var(--font-dark);
+  background-color: var(--bg-red);
+}
+
+/* Lower-footer */
 
 .sm-section {
   padding: 20px;
