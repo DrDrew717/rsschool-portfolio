@@ -180,17 +180,87 @@ p {
   padding-right: 20px;
 }
 
+.pricing-header {
+  line-height: 40px;
+  padding: 0 0 12px;
+}
+
+.pricing-text {
+  line-height: 24px;
+  padding-bottom: 40px;
+}
+
 .packages-container {
   display: flex;
   justify-content: space-between;
 }
 
 .package-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   width: 25%;
   max-width: 320px;
   height: 500px;
   border: 1px solid var(--bg-dark);
   padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.package-box:hover {
+  border-color: var(--bg-red);
+}
+
+.package-header {
+  line-height: 26px;
+  padding-bottom: 11px;
+}
+
+.package-text {
+  font: var(--font-text);
+  line-height: 28px;
+  padding-left: 12px;
+  padding-bottom: 10px;
+}
+
+.package-item {
+  position: relative;
+}
+
+.package-item::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: 11px;
+  width: 6px;
+  height: 6px;
+  background: var(--bg-dark);
+}
+
+.package-price {
+  font: var(--font-navi);
+}
+
+.package-description {
+  padding-bottom: 10px;
+  font-style: italic;
+}
+
+.package-button {
+  height: 60px;
+  width: 100%;
+  max-width: 272px;
+  font: var(--font-navi);
+  text-transform: uppercase;
+  color: var(--font-light);
+  background-color: var(--bg-dark);
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.package-box:hover .package-button {
+  color: var(--font-dark);
+  background-color: var(--bg-red);
 }
 
 /* FAQ */
@@ -300,7 +370,7 @@ p {
 }
 
 .sm-item:hover {
-  color: var(--font-hover);
+  color: var(--font-red);
 }
 
 .instagram {
