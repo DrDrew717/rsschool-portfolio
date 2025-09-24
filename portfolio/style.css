@@ -151,12 +151,12 @@ p {
 /* Portfolio */
 
 .portfolio-container {
-  padding-left: 20px;
-  padding-right: 20px;
+
 }
 
 .portfolio-header-box {
   max-width: 360px;
+  margin-left: 20px;
 }
 
 .portfolio-header {
@@ -169,8 +169,47 @@ p {
   padding-bottom: 40px;
 }
 
-.slider-container {
+.gallery-container {
+  display: flex;
+  justify-content: center;
   height: 654px;
+  max-width: 1440px;
+  overflow: hidden; 
+}
+
+.gallery {
+  display: flex;
+  column-gap: 20px;
+  width: 3920px;
+}
+
+.pic-01 {
+  width: 400px;
+  height: 534px;
+  align-self: flex-end;
+}
+
+.pic-02 {
+  width: 220px;
+  height: 220px;
+  align-self: center;
+}
+
+.pic-03 {
+  width: 280px;
+  height: 374px;
+  align-self: center;
+  margin-bottom: 40px;
+}
+
+.pic-04 {
+  width: 400px;
+  height: 534px;
+}
+
+.pic-07 {
+  width: 280px;
+  height: 374px;
 }
 
 /* Pricing */
