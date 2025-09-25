@@ -74,6 +74,7 @@ p {
 }
 
 .container {
+  width: 100%;
   max-width: 1440px;
   margin: 0 auto;
   padding: 60px 0;
@@ -281,8 +282,13 @@ p {
   padding-bottom: 38px;
 }
 
+.about-last-picture {
+  width: 100%;
+  padding-bottom: 38px;
+}
+
 .about-mid-picture {
-  max-width: 100%;
+  width: 100%;
   padding-top: 40px;
 }
 
@@ -297,13 +303,10 @@ p {
 
 /* Portfolio */
 
-.portfolio-container {
-
-}
-
 .portfolio-header-box {
   max-width: 360px;
   margin-left: 20px;
+  margin-right: 20px;
 }
 
 .portfolio-header {
@@ -611,6 +614,11 @@ p {
     --font-main-header: 300 68px Oswald;
   }
 
+  .container {
+    width: 100%;
+    max-width: 768px;
+  }
+
   /* Header */
 
   .navi {
@@ -623,11 +631,56 @@ p {
 
   /* Hero */
 
+  .hero-container {
+    height: 759px;
+    width: 100%;
+    padding: 60px 20px 59px 0;
+    margin: 0 0 0 0;
+  }
+
+  .just-line {
+    height: 432px;
+    transform: translate(-50%, 14.2%);
+  }
+
   .main-header {
     line-height: 80px;
   }
 
+  .main-box {
+    padding: 100px 0 0 20px;
+  }
+
+  .greeting-box {
+    margin: 0 0 0 0;
+  }
+
+  .portrait {
+    max-width: 220px;
+  }
+
   .photo-box {
+    display: none;
+  }
+
+  /* About */
+
+  .about-container {
+    flex-direction: column;
+    row-gap: 40px;
+  }
+
+  .about-box {
+    max-width: 728px;
+    flex: 1;
+  }
+
+  .about-picture {
+    width: 100%;
+    padding-bottom: 38px;
+  }
+
+  .about-last-picture {
     display: none;
   }
 
@@ -648,7 +701,7 @@ p {
 
   .faq-container {
     flex-direction: column;
-    row-gap: 40px;
+    row-gap: 43px;
   }
 
   .faq-header-box {
@@ -658,8 +711,12 @@ p {
   .faq-content-box {
     width: 100%;
   }
+  
+  .faq-header {
+    padding: 0 0 13px 0;
+  }
 
-  /* Footer */
+  /* Lower-footer */
 
   .instagram {
     font: var(--font-navi);
@@ -684,6 +741,26 @@ p {
   
   /* Hero */
 
+  .hero-container {
+    flex-direction: column;
+    justify-content: flex-start;
+    row-gap: 20px;
+    height: 888px;
+    padding: 60px 0 58px 0;
+  }
+
+  .reward-box {
+    display: none;
+  }
+
+  .main-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0px 20px 0 20px;
+  }
+
   .main-header {
     line-height: 64px;
   }
@@ -692,13 +769,56 @@ p {
     display: none;
   }
 
+  .scroll-down {
+    display: none;
+  }
+
+  .greeting-box {
+    row-gap: 60px;
+    margin: 0 20px;
+  }
+
+  .portrait {
+    max-width: 220px;
+  }
+
   /* Pricing */
 
   .package-box {
     width: 100%;
   }
 
-  /* Footer */
+  /* FAQ */
+
+  .faq-container {
+    flex-direction: column;
+    row-gap: 40px;
+    padding-bottom: 59px;
+  }
+  
+  .faq-text-box {
+    line-height: 24px;
+  }
+
+  /* Higher-footer */
+
+  .signup-form {
+    flex-direction: column;
+    row-gap: 7px;
+  }
+
+  .book-button {
+    max-width: 340px;
+  }
+
+  /* Lower-footer */
+
+  .sm-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 300px;
+  }
 
   .instagram {
     font: var(--font-navi);
