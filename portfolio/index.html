@@ -16,23 +16,64 @@
       <img class="heart-icon" src="./assets/svg/heart_icon.svg" alt="Heart icon">
       <nav>
         <ul class="navi">
-          <li class="navi-item"><a href="" title="">About me</a></li>
-          <li class="navi-item"><a href="" title="">Portfolio</a></li>
-          <li class="navi-item"><a href="" title="">Price</a></li>
-          <li class="navi-item"><a href="" title="">FAQ</a></li>
-          <li class="navi-item"><a href="" title="">Contacts</a></li>
+          <li class="navi-item"><a href="#about" title="About me">About me</a></li>
+          <li class="navi-item"><a href="#portfolio" title="Portfolio">Portfolio</a></li>
+          <li class="navi-item"><a href="#price" title="Price">Price</a></li>
+          <li class="navi-item"><a href="#faq" title="FAQ">FAQ</a></li>
+          <li class="navi-item"><a href="#contacts" title="Contacts">Contacts</a></li>
         </ul>
       </nav>
     </div>
   </header>
   <main>
     <section class="hero section-dark">
-      <div class="container">
-        <div>1</div>
-        <div>2</div>
+      <div class="container hero-container">
+        <div class="reward-box">
+          <div class="rotated-2">Best Photographer by MAX</div><div class="just-line"></div><div class="rotated-1">2025</div>
+        </div>
+        <div class="main-box">
+          <div class="main-wrapper">
+            <div class="counts-container">
+              <div class="counts-wrapper">
+                <div>
+                  <span class="main-counts">+</span>
+                </div>
+                <div class="counts-text-wrapper">
+                  <p class="main-counts">487</p>
+                  <p>Photo sessions</p>
+                </div>
+              </div>
+              <div class="counts-wrapper">
+                <div>
+                  <span class="main-counts">+</span>
+                </div>
+                <div class="counts-text-wrapper">
+                  <p class="main-counts">356</p>
+                  <p>Satisfied clients</p>
+                </div>
+              </div>
+            </div>
+            <h1 class="main-header">Professional<br>photographer</h1>
+            <h3 class="main-subheader">Capture the Moment. Tell Your Story.</h3>
+          </div>  
+          <div class="scroll-down">
+            <a href="#contacts" title="Scroll down">Scroll down</a>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 5V19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M19 12L12 19L5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="photo-box">
+          <img class="photo-journey" src="./assets/img/main_pic_01.jpg" title="Photo journey">
+        </div>
+        <div class="greeting-box">
+          <img class="portrait" src="./assets/img/main_pic_02.jpg" title="Portrait">
+          <p class="hero-greeting">Hi! I’m Vera, a photographer.<br>For me, photography is more than just an image.</p>
+        </div>
       </div>
     </section>
-    <section class="about section-white">
+    <section class="about section-white" id="about">
       <div class="container about-container">
         <div class="about-box">
           <img class="about-picture" src="./assets/img/pic_01.jpg" title="Vera picture 1">
@@ -49,7 +90,7 @@
         </div>        
       </div>
     </section>
-    <section class="portfolio section-dark">
+    <section class="portfolio section-dark" id="portfolio">
       <div class="container portfolio-container">
         <div class="portfolio-header-box">
           <h2 class="portfolio-header">My portfolio</h2>
@@ -73,7 +114,7 @@
         </div>
       </div>
     </section>
-    <section class="price section-white">
+    <section class="price section-white" id="price">
       <div class="container pricing-container">
         <h2 class="pricing-header">Packages & Pricing</h2>
         <p class="pricing-text">Choose the package that suits your story. All options are customizable to your needs.</p>
@@ -157,7 +198,7 @@
         </div>
       </div>
     </section>
-    <section class="faq section-dark">
+    <section class="faq section-dark" id="faq">
       <div class="container faq-container">
         <div class="faq-header-box">
           <h2 class="faq-header">Frequently Asked Questions</h2>
@@ -167,56 +208,72 @@
           <div class="faq-wrapper">
             <div class="question-wrapper">
               <h3 class="faq-subheader">How do I book a shoot?</h3>
-              <img class="faq-button" src="./assets/svg/minus.svg" title="hide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="2" viewBox="0 0 20 2" fill="none">
+                <path d="M15 0.25C15.4142 0.25 15.75 0.585786 15.75 1C15.75 1.41421 15.4142 1.75 15 1.75H1C0.585786 1.75 0.25 1.41421 0.25 1C0.25 0.585786 0.585786 0.25 1 0.25H15Z" fill="currentColor"/>
+              </svg>
             </div>
             <p class="faq-answer shown-answer">Super simple – just message me through any convenient platform (Instagram, Telegram, WhatsApp, or the contact form on this site). We’ll discuss your preferred date, city, and session type. Once confirmed, I’ll reserve the date for you and send over preparation tips.</p>
           </div>
           <div class="faq-wrapper">
             <div class="question-wrapper">
               <h3 class="faq-subheader">Can I choose the location myself?</h3>
-              <img class="faq-button" src="./assets/svg/plus.svg" title="reveal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
+              </svg>
             </div>
             <p class="faq-answer">Absolutely! If there’s a special place you love or have in mind — I’m happy to shoot there. If you’re unsure, I can suggest beautiful spots with great lighting and atmosphere, tailored to your vision and mood.</p>
           </div>
           <div class="faq-wrapper">
             <div class="question-wrapper">
               <h3 class="faq-subheader">How long does the shoot take?</h3>
-              <img class="faq-button" src="./assets/svg/plus.svg" title="reveal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
+              </svg>
             </div>
             <p class="faq-answer">That depends on the package you choose. On average, sessions last from 1 to 4 hours. We’ll plan the pace and type of shoot together — from relaxed city strolls and love stories to more dynamic or editorial sessions.</p>
           </div>
           <div class="faq-wrapper">
             <div class="question-wrapper">
               <h3 class="faq-subheader">When will I receive the photos?</h3>
-              <img class="faq-button" src="./assets/svg/plus.svg" title="reveal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
+              </svg>
             </div>
             <p class="faq-answer">You’ll receive your edited photos within 7–14 days. For event and wedding sessions — up to 30 days. I deliver them in a stylish online gallery, where you can download them in full quality or easily share with friends and family.</p>
           </div>
           <div class="faq-wrapper">
             <div class="question-wrapper">
               <h3 class="faq-subheader">Will you help me pose?</h3>
-              <img class="faq-button" src="./assets/svg/plus.svg" title="reveal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
+              </svg>
             </div>
             <p class="faq-answer">Definitely! I’ll guide you gently throughout the session — where to look, how to move, how to relax. The goal is to make you feel comfortable and natural. My approach is relaxed, and I’ll never force awkward poses. The result? Real, expressive, and beautiful photos.</p>
           </div>
           <div class="faq-wrapper">
             <div class="question-wrapper">
               <h3 class="faq-subheader">What should I wear?</h3>
-              <img class="faq-button" src="./assets/svg/plus.svg" title="reveal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
+              </svg>
             </div>
             <p class="faq-answer">After booking, I’ll send you a style guide with suggestions for colors, textures, and combinations. The most important thing is that you feel confident in your outfit. I’m also happy to help you coordinate looks or plan something cohesive for couples or groups.</p>
           </div>
           <div class="faq-wrapper">
             <div class="question-wrapper">
               <h3 class="faq-subheader">Do you retouch the photos?</h3>
-              <img class="faq-button" src="./assets/svg/plus.svg" title="reveal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
+              </svg>
             </div>
             <p class="faq-answer">Yes, all photos are color-corrected and lightly retouched. My editing style is clean and natural — no overdone filters or fake skin. Just you, at your best. Extra retouching is available upon request.</p>
           </div>
           <div class="faq-wrapper">
             <div class="question-wrapper">
               <h3 class="faq-subheader">Can I get the raw files?</h3>
-              <img class="faq-button" src="./assets/svg/plus.svg" title="reveal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
+              </svg>
             </div>
             <p class="faq-answer">I don’t deliver RAW files. My work includes not only shooting, but also careful selection and editing to create a complete and polished result. You’ll receive only the best images, ready for printing, sharing, or publishing.</p>
           </div>
@@ -225,7 +282,7 @@
     </section>
   </main>
   <footer>
-    <div class="section-white">
+    <div class="section-white" id="contacts">
       <div class="container signup-container">
         <h3 class="signup-header">Like my portfolio? Sign up for a shoot!</h3>
         <form class="signup-form">
