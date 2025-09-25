@@ -26,7 +26,6 @@ html {
 
 body {
   margin: 0;
-  /*font: var(--font-text);*/
 }
 
 a {
@@ -108,6 +107,15 @@ p {
 }
 
 .navi-item:hover {
+  color: var(--font-red);
+}
+
+.burger-button {
+  display: none;
+  transition: color 0.3s ease;
+}
+
+.burger-button:hover {
   color: var(--font-red);
 }
 
@@ -575,11 +583,12 @@ p {
   font: var(--font-navi);
   color: var(--font-light);
   text-transform: uppercase;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .sm-item:hover {
   color: var(--font-red);
+  opacity: 100%;
 }
 
 .instagram {
@@ -598,9 +607,101 @@ p {
 }
 
 @media (max-width: 768px) {
-  
+  :root {
+    --font-main-header: 300 68px Oswald;
+  }
+
+  /* Header */
+
+  .navi {
+    display: none;
+  }
+
+  .burger-button {
+    display: block;
+  }
+
+  /* Hero */
+
+  .main-header {
+    line-height: 80px;
+  }
+
+  .photo-box {
+    display: none;
+  }
+
+  /* Pricing */
+
+  .packages-container {
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+
+  .package-box {
+    width: 50%;
+  }
+
+  /* FAQ */
+
+  .faq-container {
+    flex-direction: column;
+    row-gap: 40px;
+  }
+
+  .faq-header-box {
+    width: 100%;
+  }
+
+  .faq-content-box {
+    width: 100%;
+  }
+
+  /* Footer */
+
+  .instagram {
+    font: var(--font-navi);
+    opacity: 100%;
+  }
 }
 
 @media (max-width: 380px) {
+  :root {
+    --font-main-header: 300 56px Oswald;
+  }
+
+  /* Header */
+
+  .navi {
+    display: none;
+  }
+
+  .burger-button {
+    display: block;
+  }
   
+  /* Hero */
+
+  .main-header {
+    line-height: 64px;
+  }
+
+  .photo-box {
+    display: none;
+  }
+
+  /* Pricing */
+
+  .package-box {
+    width: 100%;
+  }
+
+  /* Footer */
+
+  .instagram {
+    font: var(--font-navi);
+    opacity: 100%;
+  }
 }
