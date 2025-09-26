@@ -127,6 +127,7 @@ p {
   justify-content: space-between;
   height: 865px;
   padding: 61px 0 58px 0;
+  flex: 1 1 0;
 }
 
 .reward-box {
@@ -140,31 +141,25 @@ p {
 }
 
 .rotated-1 {
-  display: inline-block;
-  transform: rotate(-90deg) translateY(110%);
-  transform-origin: left bottom;
+  writing-mode: sideways-lr;
+  transform: translate(7%, -5%);
   font: var(--font-vertical-text);
-  height: 16px;
-  width: 30px;
   line-height: 16px;
+  width: 20px;
 }
 
 .just-line {
-  display: inline-block;
   align-self: center;
   width: 2px;
   height: 536px;
-  transform: translateY(11.7%);
   background-color: var(--bg-light);
 }
 
 .rotated-2 {
   display: inline-block;
-  transform: rotate(-90deg) translate(-89%, 110%);
-  transform-origin: left bottom;
+  writing-mode: sideways-lr;
+  transform: translate(7%, 2%);
   font: var(--font-vertical-text);
-  height: 16px;
-  width: 155px;
   line-height: 16px;
 }
 
@@ -208,7 +203,10 @@ p {
 
 .main-header {
   font: var(--font-main-header);
-  line-height: 132px;
+  /*font-size: clamp(116px, calc(68px + (116 - 68) * ((100vw - 768px) / (1440 - 768))), 68px); clamp(116px, 15.8%, 68px);*/
+  /*line-height: clamp(132px, calc(80px + (132 - 80) * ((100vw - 768px) / (1440 - 768))), 80px); clamp(132px, 18%, 80px);*/
+  font-size: clamp(56px, 8.82vw, 116px);
+  line-height: clamp(64px, 10.42vw, 132px);
   text-transform: uppercase;
 }
 
@@ -234,11 +232,14 @@ p {
 .photo-box {
   display: flex;
   align-items: center;
+  width: 100%;
+  max-width: 220px;
   border: 0px solid yellow;
   margin: 0 20px;
 }
 
 .photo-journey {
+  width: 100%;
   max-width: 220px;
 }
 
@@ -246,6 +247,8 @@ p {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  width: 100%;
+  max-width: 280px;
   align-items: end;
   border: 0px solid yellow;
   margin: 0 20px;
@@ -381,17 +384,21 @@ p {
 
 .packages-container {
   display: flex;
-  justify-content: space-between;
+
+  justify-content: center;
+  flex-wrap: wrap;
+
   column-gap: 40px;
+  row-gap: 40px;
 }
 
 .package-box {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  width: 25%;
-  max-width: 320px;
-  min-height: 500px;
+  
+  width: 320px;
+  height: 500px;
   border: 1px solid var(--bg-dark);
   padding: 24px;
   transition: all 0.3s ease;
@@ -602,11 +609,14 @@ p {
 /* Media queries */
 
 @media (max-width: 1280px) {
-  
-}
+  .photo-box {
+    display: none;
+  }
 
-@media (max-width: 1024px) {
-  
+  .portrait {
+    width: 100%;
+    max-width: 280px;
+  }
 }
 
 @media (max-width: 768px) {
@@ -631,6 +641,10 @@ p {
 
   /* Hero */
 
+  .container {
+    max-width: 768px;
+  }
+
   .hero-container {
     height: 759px;
     width: 100%;
@@ -640,11 +654,11 @@ p {
 
   .just-line {
     height: 432px;
-    transform: translate(-50%, 14.2%);
+    transform: translateX(-50%);
   }
 
   .main-header {
-    line-height: 80px;
+
   }
 
   .main-box {
@@ -652,10 +666,13 @@ p {
   }
 
   .greeting-box {
+    width: 100%;
+    max-width: 220px;
     margin: 0 0 0 0;
   }
 
   .portrait {
+    width: 100%;
     max-width: 220px;
   }
 
@@ -694,7 +711,7 @@ p {
   }
 
   .package-box {
-    width: 50%;
+    
   }
 
   /* FAQ */
@@ -724,7 +741,80 @@ p {
   }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 720px) {
+  .counts-container {
+    column-gap: 30px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-container {
+    flex-direction: column;
+    justify-content: flex-start;
+    row-gap: 20px;
+    height: 888px;
+    padding: 60px 0 58px 0;
+  }
+
+  .counts-container {
+    column-gap: 60px;
+  }
+
+  .reward-box {
+    display: none;
+  }
+
+  .main-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0px 20px 0 20px;
+  }
+
+  .scroll-down {
+    display: none;
+  }
+
+  .greeting-box {
+    align-self: flex-end;
+    row-gap: 60px;
+    margin: 0 20px;
+  }
+
+  .portrait {
+    max-width: 220px;
+  }
+
+    /* Higher-footer */
+
+  .signup-form {
+    flex-direction: column;
+    align-items: center;
+    row-gap: 7px;
+    max-width: 340px;
+  }
+
+  .book-button {
+    max-width: 340px;
+  }
+
+  /* Lower-footer */
+
+  .sm-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 300px;
+  }
+
+  .instagram {
+    font: var(--font-navi);
+    opacity: 100%;
+  }
+}
+
+@media (max-width: 380px) and (pointer: fine) {
   :root {
     --font-main-header: 300 56px Oswald;
   }
@@ -785,7 +875,7 @@ p {
   /* Pricing */
 
   .package-box {
-    width: 100%;
+   
   }
 
   /* FAQ */
