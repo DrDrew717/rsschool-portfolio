@@ -741,7 +741,7 @@ p {
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 720px)  {
   .counts-container {
     column-gap: 30px;
   }
@@ -814,7 +814,7 @@ p {
   }
 }
 
-@media (max-width: 380px) and (pointer: fine) {
+@media (max-width: 380px) {
   :root {
     --font-main-header: 300 56px Oswald;
   }
@@ -913,5 +913,35 @@ p {
   .instagram {
     font: var(--font-navi);
     opacity: 100%;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  /* Hover off */
+
+  .navi-item:hover,
+  .burger-button:hover,
+  .scroll-down:hover,
+  .question-wrapper:hover,
+  .sm-item:hover {
+    color: inherit;
+  }
+
+  .package-box:hover {
+    border-color: var(--bg-dark);
+  }
+
+  .package-box:hover .package-button {
+    color: var(--font-light);
+    background-color: var(--bg-dark);
+  }
+
+  .signup-input:hover {
+    border-color: inherit;
+  }
+
+  .book-button:hover {
+    color: inherit;
+    background-color: inherit;
   }
 }
