@@ -306,6 +306,14 @@ p {
 
 /* Portfolio */
 
+.portfolio {
+  padding-bottom: 60px;
+}
+
+.portfolio-container {
+  padding-bottom: 0;
+}
+
 .portfolio-header-box {
   max-width: 360px;
   margin-left: 20px;
@@ -326,7 +334,6 @@ p {
   display: flex;
   justify-content: center;
   height: 654px;
-  max-width: 1440px;
   overflow: hidden; 
 }
 
