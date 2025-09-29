@@ -212,11 +212,16 @@ p {
 
 .scroll-down {
   display: flex;
+  align-items: center;
   column-gap: 8px;
   width: 120px;
   font: var(--font-text);
   line-height: 24px;
   transition: color 0.3s ease;
+}
+
+.scroll-down-arrow {
+  transform: translate(4px, 6px);
 }
 
 .scroll-down:hover {
