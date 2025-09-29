@@ -125,6 +125,7 @@ p {
 .hero-container {
   display: flex;
   justify-content: space-between;
+  position: relative;
   height: 865px;
   padding: 61px 0 58px 0;
   flex: 1 1 0;
@@ -137,7 +138,7 @@ p {
   position: relative;
   width: 60px;
   padding: 0 20px 0 20px;
-  margin: 0 20px 0 0;
+  margin: 0 clamp(0px, calc(0px + (20 - 0) * ((100vw - 380px) / (1440 - 380))), 20px) 0 0;
 }
 
 .rotated-1 {
@@ -167,8 +168,9 @@ p {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  flex: 1 1 0;
   width: 100%;
-  padding: 100px 20px 0 20px;
+  padding: 100px clamp(10px, calc(10px + (20 - 10) * ((100vw - 380px) / (1440 - 380))), 20px) 2px clamp(0px, calc(0px + (20 - 10) * ((100vw) / (1440 - 768))), 20px);
 }
 
 .main-wrapper {
@@ -203,8 +205,6 @@ p {
 
 .main-header {
   font: var(--font-main-header);
-  /*font-size: clamp(116px, calc(68px + (116 - 68) * ((100vw - 768px) / (1440 - 768))), 68px); clamp(116px, 15.8%, 68px);*/
-  /*line-height: clamp(132px, calc(80px + (132 - 80) * ((100vw - 768px) / (1440 - 768))), 80px); clamp(132px, 18%, 80px);*/
   font-size: clamp(56px, 8.82vw, 116px);
   line-height: clamp(64px, 10.42vw, 132px);
   text-transform: uppercase;
@@ -232,34 +232,43 @@ p {
 .photo-box {
   display: flex;
   align-items: center;
+  flex: 1 1 0;
   width: 100%;
   max-width: 220px;
   border: 0px solid yellow;
-  margin: 0 20px;
+  margin: 0 clamp(10px, clamp(0px, calc(0px + (20 - 0) * ((100vw - 380px) / (1440 - 380))), 20px), 20px) 0 clamp(0px, calc(0px + (20 - 0) * ((100vw - 380px) / (1440 - 380))), 20px);
 }
 
 .photo-journey {
+  /*width: 100%;
+  max-width: 220px;*/
   width: 100%;
-  max-width: 220px;
 }
 
 .greeting-box {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  flex: 1 1 0;
   width: 100%;
   max-width: 280px;
   align-items: end;
   border: 0px solid yellow;
-  margin: 0 20px;
+  margin: 0 20px 0 clamp(0px, calc(0px + (20 - 0) * ((100vw - 380px) / (1440 - 380))), 20px);
 }
 
 .portrait {
-  max-width: 280px;
+  /*width: 100%;
+  max-width: 280px;*/
+  width: 100%;
+  min-width: 140px;
 }
 
 .hero-greeting {
-  max-width: 220px;
+  position: absolute;
+  right: 20px;
+  bottom: 60px;
+  width: 220px;
   text-align: right;
   font: var(--font-text);
   line-height: 24px;
@@ -617,14 +626,14 @@ p {
 /* Media queries */
 
 @media (max-width: 1280px) {
-  .photo-box {
-    display: none;
+  
+  /*.photo-box {
+    margin: 0 10px;
   }
 
-  .portrait {
-    width: 100%;
-    max-width: 280px;
-  }
+  .greeting-box {
+    margin: 0 20px 0 10px;
+  }*/
 
   .packages-container {
     column-gap: 20px;
@@ -679,23 +688,23 @@ p {
     margin: 0 0 0 0;
   }
 
+  .reward-box {
+    margin: 0 clamp(0px, calc(0px + (20 - 0) * ((100vw - 380px) / (768 - 380))), 20px) 0 0;
+  }
+
   .just-line {
     height: 432px;
     transform: translateX(-50%);
   }
 
-  .main-header {
-
-  }
-
   .main-box {
-    padding: 100px 0 0 20px;
+    padding: 100px 0 0 clamp(0px, calc(0px + (20 - 0) * ((100vw - 380px) / (768 - 380))), 20px);
   }
 
   .greeting-box {
     width: 100%;
     max-width: 220px;
-    margin: 0 0 0 0;
+    margin: 0 0 0 clamp(0px, calc(0px + (20 - 0) * ((100vw - 380px) / (768 - 380))), 20px);
   }
 
   .portrait {
@@ -772,9 +781,13 @@ p {
   .counts-container {
     column-gap: 30px;
   }
+
+  .main-box {
+    /*padding-left: 0;*/
+  }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 580px) {
   .hero-container {
     flex-direction: column;
     justify-content: flex-start;
@@ -820,6 +833,10 @@ p {
 
   .sm-item {
     padding: 0 10px;
+  }
+
+  .portrait {
+    margin-bottom: 133px;
   }
 }
 
@@ -897,8 +914,8 @@ p {
   }
 
   .greeting-box {
-    row-gap: 60px;
-    margin: 0 20px;
+    /*row-gap: 60px;
+    margin: 0 20px;*/
   }
 
   .portrait {
