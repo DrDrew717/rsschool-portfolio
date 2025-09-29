@@ -625,6 +625,10 @@ p {
     width: 100%;
     max-width: 280px;
   }
+
+  .packages-container {
+    column-gap: 20px;
+  }
 }
 
 @media (max-width: 1024px) {
@@ -808,8 +812,19 @@ p {
   .portrait {
     max-width: 220px;
   }
+}
 
-    /* Higher-footer */
+@media (max-width: 580px) {
+
+  /* Lower-footer */
+
+  .sm-item {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 500px) {
+  /* Higher-footer */
 
   .signup-form {
     flex-direction: column;
@@ -829,11 +844,6 @@ p {
     flex-direction: column;
     justify-content: space-around;
     height: 300px;
-  }
-
-  .instagram {
-    font: var(--font-navi);
-    opacity: 100%;
   }
 }
 
@@ -931,11 +941,6 @@ p {
     flex-direction: column;
     justify-content: space-around;
     height: 300px;
-  }
-
-  .instagram {
-    font: var(--font-navi);
-    opacity: 100%;
   }
 }
 
