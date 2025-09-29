@@ -334,7 +334,7 @@ p {
   display: flex;
   justify-content: center;
   height: 654px;
-  overflow: hidden; 
+  overflow: hidden;
 }
 
 .gallery {
@@ -391,10 +391,8 @@ p {
 
 .packages-container {
   display: flex;
-
   justify-content: center;
-  flex-wrap: wrap;
-
+  /*flex-wrap: wrap;*/
   column-gap: 40px;
   row-gap: 40px;
 }
@@ -403,9 +401,12 @@ p {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  
-  width: 320px;
-  height: 500px;
+  width: 100%;
+  max-width: 320px;
+  min-width: 200px;
+  height: auto;
+  max-height: 680px;
+  min-height: 500px;
   border: 1px solid var(--bg-dark);
   padding: 24px;
   transition: all 0.3s ease;
@@ -626,6 +627,21 @@ p {
   }
 }
 
+@media (max-width: 1024px) {
+  
+  /* Pricing */
+
+  .packages-container {
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+  
+  .package-box {
+    flex: 1 1 320px;
+  }
+}
+
 @media (max-width: 768px) {
   :root {
     --font-main-header: 300 68px Oswald;
@@ -718,7 +734,7 @@ p {
   }
 
   .package-box {
-    
+    flex: 1 1 280px;
   }
 
   /* FAQ */
