@@ -9,7 +9,6 @@
   --font-section-header: 400 32px Oswald;
   --font-section-subheader: 400 20px Oswald;
   --font-navi: 400 16px Oswald;
-  --font-instagram: 400 16px Orbit;
   --font-text: 400 16px Mulish;
   --font-vertical-text: 500 12px Mulish;
   --font-counts: 300 48px Oswald;
@@ -623,11 +622,6 @@ p {
   opacity: 100%;
 }
 
-.instagram {
-  font: var(--font-instagram);
-  opacity: 60%;
-}
-
 /* Media queries */
 
 @media (max-width: 1280px) {
@@ -772,13 +766,6 @@ p {
   
   .faq-header {
     padding: 0 0 13px 0;
-  }
-
-  /* Lower-footer */
-
-  .instagram {
-    font: var(--font-navi);
-    opacity: 100%;
   }
 }
 
