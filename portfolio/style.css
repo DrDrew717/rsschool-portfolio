@@ -250,8 +250,6 @@ p {
 }
 
 .photo-journey {
-  /*width: 100%;
-  max-width: 220px;*/
   width: 100%;
 }
 
@@ -263,7 +261,6 @@ p {
   width: 100%;
   max-width: 280px;
   align-items: end;
-  border: 0px solid yellow;
   margin: 0 20px 0 clamp(0px, calc(0px + (20 - 0) * ((100vw - 380px) / (1440 - 380))), 20px);
 }
 
@@ -411,7 +408,6 @@ p {
 .packages-container {
   display: flex;
   justify-content: center;
-  /*flex-wrap: wrap;*/
   column-gap: 40px;
   row-gap: 40px;
 }
@@ -602,6 +598,81 @@ p {
   background-color: var(--bg-red);
 }
 
+/* Modal */
+
+.modal-container {
+  display: none;
+  position: fixed;
+  inset: 0;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background-color: #222222c5;
+  padding: 20px;
+}
+
+.modal {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  padding: 60px;
+  row-gap: 12px;
+  background-color: var(--bg-light);
+}
+
+.signup-header-modal {
+  text-align: center;
+  line-height: 28px; 
+}
+
+.signup-form-modal {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 8px;
+  width: 100%;
+}
+
+.book-button-modal {
+  height: 60px;
+  width: 100%;
+  font: var(--font-navi);
+  text-transform: uppercase;
+  color: var(--font-light);
+  background-color: var(--bg-dark);
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.book-button-modal:hover {
+  color: var(--font-dark);
+  background-color: var(--bg-red);
+}
+
+.button-box-modal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 60px;
+  height: 60px;
+}
+
+.button-close-modal path {
+  transition: stroke 0.3s ease;
+}
+
+.button-close-modal:hover path {
+  stroke: var(--bg-red);
+}
+
 /* Lower-footer */
 
 .sm-section {
@@ -632,13 +703,7 @@ p {
 
 @media (max-width: 1280px) {
   
-  /*.photo-box {
-    margin: 0 10px;
-  }
-
-  .greeting-box {
-    margin: 0 20px 0 10px;
-  }*/
+  /* Pricing */
 
   .packages-container {
     column-gap: 20px;
@@ -688,17 +753,41 @@ p {
     position: absolute;
     inset: 0;
     width: 100%;
-    height: 740px;
+    height: 100vh;
     z-index: 10;
-    background-color: var(--bg-dark);
-    border: 0px solid greenyellow;
+    overflow: hidden;
+    pointer-events: none; 
   }
 
   .burger-navi {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
+    padding-top: 220px;
+    background-color: var(--bg-dark);
+    width: 100%;
+    transform: translateX(100%);
+    transition: transform 0.5s ease;
+    pointer-events: auto; 
+  }
+
+  .navi-item {
+    padding: 0 0 0 0;
+  }
+
+  .navi-item a {
+    text-align: center;
+    display: inline-block;
+    padding: 10px;
+  }
+
+  .open-menu {
+    transform: translateX(0%);
+  }
+
+  .no-scroll {
+    overflow: hidden;
   }
 
   .navi-item {
@@ -956,6 +1045,20 @@ p {
   .package-box {
    
   }
+
+  /* Modal */
+
+.modal {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  max-width: 340px;
+  padding: 60px 20px;
+  row-gap: 12px;
+  background-color: var(--bg-light);
+}
 
   /* FAQ */
 
