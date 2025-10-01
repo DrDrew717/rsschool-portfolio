@@ -27,6 +27,10 @@ body {
   margin: 0;
 }
 
+.no-scroll {
+  overflow: hidden;
+}
+
 a {
   text-decoration: none;
   color: inherit;
@@ -784,10 +788,6 @@ p {
 
   .open-menu {
     transform: translateX(0%);
-  }
-
-  .no-scroll {
-    overflow: hidden;
   }
 
   .navi-item {

@@ -25,15 +25,29 @@ naviItems.forEach((item) => {
 /* Modals */
 
 const packageButtons = document.querySelectorAll('.package-button');
-const modalWindow = document.querySelector('.modal-container');
-console.log(modalWindow);
+const modalContainer = document.querySelector('.modal-container');
+const modal = document.querySelector('.modal');
+const closeModalButton = document.querySelector('.button-close-modal');
 
 packageButtons.forEach((item) => {
   item.addEventListener('click', () => {
-    modalWindow.style.display = 'flex';
+    modalContainer.style.display = 'flex';
     body.classList.add('no-scroll');
   })
 })
+
+closeModalButton.addEventListener('click', () => {
+  modalContainer.style.display = 'none';
+  body.classList.remove('no-scroll');
+})
+
+modalContainer.addEventListener('click', (event) => {
+  console.log(event.target);
+  if (!modal.contains(event.target)) {
+    modalContainer.style.display = 'none';
+    body.classList.remove('no-scroll');
+  }
+});
 
 /* FAQ accordions */
 
