@@ -580,6 +580,41 @@ p {
   color: var(--font-red);
 }
 
+.question-wrapper:hover .faq-button-box * {
+  background-color: var(--bg-red);
+}
+
+.faq-button-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+}
+
+.cross-line1 {
+  width: 15.5px;
+  height: 1.5px;
+  border-radius: 1px;
+  background-color: var(--bg-light);
+  transition: background-color 0.3s ease;
+}
+
+.cross-line2 {
+  position: absolute;
+  width: 15.5px;
+  height: 1.5px;
+  border-radius: 1px;
+  background-color: var(--bg-light);
+  transform: rotate(90deg);
+  transition: transform 0.3s ease, background-color 0.3s ease;;
+}
+
+.cross-line-rotate {
+  transform: rotate(0deg);
+}
+
 .faq-subheader {
   padding: 18px 0 17px 0;
   line-height: 28px;

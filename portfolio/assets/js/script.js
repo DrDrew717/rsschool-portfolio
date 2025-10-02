@@ -70,19 +70,24 @@ let activeIndex = localStorage.getItem('activeAnswerIndex');
 
 if(activeIndex) {
   faqItems[Number(activeIndex)].lastElementChild.classList.add('shown-answer');
+  faqItems[Number(activeIndex)].firstElementChild.querySelector('.faq-button-box .cross-line2').classList.add('cross-line-rotate');
 } else {
   faqItems[0].lastElementChild.classList.add('shown-answer');
+  faqItems[0].firstElementChild.querySelector('.faq-button-box .cross-line2').classList.add('cross-line-rotate');
 }
 
 faqItems.forEach((item, index) => {
   item.firstElementChild.addEventListener('click', () => {
     if(item.lastElementChild.classList.contains('shown-answer')) {
       item.lastElementChild.classList.remove('shown-answer');
+      item.firstElementChild.querySelector('.faq-button-box .cross-line2').classList.remove('cross-line-rotate');
     } else {
       faqItems.forEach((item) => { 
         item.lastElementChild.classList.remove('shown-answer');
+        item.firstElementChild.querySelector('.faq-button-box .cross-line2').classList.remove('cross-line-rotate');
       })
       item.lastElementChild.classList.add('shown-answer');
+      item.firstElementChild.querySelector('.faq-button-box .cross-line2').classList.add('cross-line-rotate');
     }
 
     if(item.lastElementChild.classList.contains('shown-answer')){
@@ -92,8 +97,6 @@ faqItems.forEach((item, index) => {
     }
   })
 })
-
-
 
 
 
