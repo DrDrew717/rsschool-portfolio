@@ -50,7 +50,6 @@ closeModalButton.addEventListener('click', () => {
 })
 
 modalContainer.addEventListener('click', (event) => {
-  console.log(event.target);
   if (!modal.contains(event.target)) {
     modalContainer.style.display = 'none';
     body.classList.remove('no-scroll');
@@ -66,15 +65,27 @@ bookButton.addEventListener('click', (event) => {
 
 /* FAQ accordions */
 
-const faqHeaders = document.querySelector('.question-wrapper');
-const faqAnswers = document.querySelector('.faq-answer');
-/*
-faqHeaders.forEach((item) => {
-  item.addEventListener('click', () => {
+const faqItems = document.querySelectorAll('.faq-wrapper');
+
+faqItems.forEach((item) => {
+  item.firstElementChild.addEventListener('click', () => {
     
+    if(item.lastElementChild.classList.contains('shown-answer')) {
+    
+      item.lastElementChild.classList.remove('shown-answer');
+    
+    } else {
+      faqItems.forEach((item) => { 
+        item.lastElementChild.classList.remove('shown-answer');
+      })
+
+      item.lastElementChild.classList.toggle('shown-answer');
+    }
   })
 })
-*/
+
+
+
 
 
 
