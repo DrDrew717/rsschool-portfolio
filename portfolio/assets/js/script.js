@@ -66,20 +66,29 @@ bookButton.addEventListener('click', (event) => {
 /* FAQ accordions */
 
 const faqItems = document.querySelectorAll('.faq-wrapper');
+let activeIndex = localStorage.getItem('activeAnswerIndex');
 
-faqItems.forEach((item) => {
+if(activeIndex) {
+  faqItems[Number(activeIndex)].lastElementChild.classList.add('shown-answer');
+} else {
+  faqItems[0].lastElementChild.classList.add('shown-answer');
+}
+
+faqItems.forEach((item, index) => {
   item.firstElementChild.addEventListener('click', () => {
-    
     if(item.lastElementChild.classList.contains('shown-answer')) {
-    
       item.lastElementChild.classList.remove('shown-answer');
-    
     } else {
       faqItems.forEach((item) => { 
         item.lastElementChild.classList.remove('shown-answer');
       })
+      item.lastElementChild.classList.add('shown-answer');
+    }
 
-      item.lastElementChild.classList.toggle('shown-answer');
+    if(item.lastElementChild.classList.contains('shown-answer')){
+      localStorage.setItem('activeAnswerIndex', index);
+    } else {
+      localStorage.removeItem('activeAnswerIndex');
     }
   })
 })
