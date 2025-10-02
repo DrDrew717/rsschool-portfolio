@@ -1,24 +1,31 @@
 /* Burger menu */
 
-const burgerMenuOpenButton = document.querySelector('.burger-button');
+const burgerMenuOpenButton = document.querySelector('.burger-button-box');
 const burgerMenu = document.querySelector('.burger-navi');
 const body = document.querySelector('body');
 const naviItems = document.querySelectorAll('.burger-navi li a');
+const lines = document.querySelectorAll('.burger-button');
 
 burgerMenuOpenButton.addEventListener('click', () => {
   burgerMenu.classList.toggle('open-menu');
   body.classList.toggle('no-scroll');
+  lines.forEach((item, index) => {
+    item.classList.toggle(`cross${index + 1}`);
+  })
 })
 
 naviItems.forEach((item) => {
   item.addEventListener('click', function(event) {
     burgerMenu.classList.remove('open-menu');
     body.classList.remove('no-scroll');
+    lines.forEach((item, index) => {
+      item.classList.remove(`cross${index + 1}`);
+    })
 
     event.preventDefault();
     setTimeout(() => {
       window.location.href = item.href;
-    }, 200);
+    }, 300);
   })
 })
 
@@ -28,6 +35,7 @@ const packageButtons = document.querySelectorAll('.package-button');
 const modalContainer = document.querySelector('.modal-container');
 const modal = document.querySelector('.modal');
 const closeModalButton = document.querySelector('.button-close-modal');
+const bookButton = document.querySelector('.book-button-modal');
 
 packageButtons.forEach((item) => {
   item.addEventListener('click', () => {
@@ -48,6 +56,13 @@ modalContainer.addEventListener('click', (event) => {
     body.classList.remove('no-scroll');
   }
 });
+
+/* to prevent page scroll after clicking on "BOOK NOW" button, while it haven't got her own func */
+
+bookButton.addEventListener('click', (event) => {
+  console.log('it was click');
+  event.preventDefault();
+})
 
 /* FAQ accordions */
 

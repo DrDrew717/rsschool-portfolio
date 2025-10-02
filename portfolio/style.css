@@ -114,13 +114,69 @@ p {
   color: var(--font-red);
 }
 
-.burger-button {
+.burger-button-box {
+  position: relative;
   display: none;
-  transition: color 0.3s ease;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  margin: 20px;
 }
 
-.burger-button:hover {
-  color: var(--font-red);
+.burger-button {
+  position: absolute;
+  height: 2px;
+  width: 10px;
+  background-color: var(--bg-light);
+  transition: background-color 0.3s ease;
+}
+
+.burger-button-box:hover .burger-button {
+  background-color: var(--bg-red);
+}
+
+.line1 {
+  left: 8px;
+  top: 5px;
+  transition: transform 0.3s ease;
+}
+
+.cross1 {
+  transform: rotate(45deg) translate(-3.5px, 3.5px);
+}
+
+.line2 {
+  left: 10px;
+  top: 5px;
+  transition: transform 0.3s ease;
+}
+
+.cross2 {
+  transform: rotate(-45deg);
+}
+
+.line3 {
+  left: 0;
+  top: 13px;
+  transition: transform 0.3s ease;
+}
+
+.cross3 {
+  left: 3px;
+  top: 12px;
+  transform: rotate(-45deg) translate(-0px, 0px);
+}
+
+.line4 {
+  left: 10px;
+  top: 13px;
+  transition: transform 0.3s ease;
+}
+
+.cross4 {
+  top: 12px;
+  transform: rotate(45deg) translate(-0px, -0px);
 }
 
 /* Burger menu */
@@ -745,8 +801,8 @@ p {
     display: none;
   }
 
-  .burger-button {
-    display: block;
+  .burger-button-box {
+    display: flex;
   }
 
   /* Burger menu */
@@ -991,10 +1047,6 @@ p {
 
   .navi {
     display: none;
-  }
-
-  .burger-button {
-    display: block;
   }
   
   /* Hero */
