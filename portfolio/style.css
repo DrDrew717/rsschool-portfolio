@@ -417,6 +417,7 @@ p {
   display: flex;
   column-gap: 20px;
   width: 3920px;
+  transition: transform 0.3s ease;
 }
 
 .pic-01 {
@@ -853,7 +854,7 @@ p {
     position: absolute;
     inset: 0;
     width: 100%;
-    height: 100vh;
+    height: calc(100vh - 60px);
     z-index: 10;
     overflow: hidden;
     pointer-events: none; 
@@ -862,14 +863,13 @@ p {
   .burger-navi {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
+    justify-content: center;
     align-items: center;
-    padding-top: 220px;
     background-color: var(--bg-dark);
     width: 100%;
     transform: translateX(100%);
     transition: transform 0.5s ease;
-    pointer-events: auto; 
+    pointer-events: auto;
   }
 
   .navi-item {
