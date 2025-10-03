@@ -126,3 +126,46 @@ container.addEventListener('mousemove', (target) => {
   }
 })
 
+/* for touch screens */
+let firstTouch;
+let y = 0;
+let w = (gallery.scrollWidth - container.clientWidth + 40)/2;
+
+container.addEventListener('touchstart', (target) => {
+  firstTouch = target.touches[0].clientX;
+});
+
+container.addEventListener('touchmove', (target) => {
+  let path = firstTouch - target.touches[0].clientX;
+  console.log(container.clientWidth, gallery.scrollWidth, w);
+
+  if (Math.abs(y - path) < w) {
+    gallery.style.transform = `translateX(${y - path}px)`;
+  } else {
+    if (y > 0) {
+      gallery.style.transform = `translateX(${w}px)`;
+      y = w;
+    } else if (y < 0) {
+      gallery.style.transform = `translateX(${-w}px)`;
+      y = -w;
+    }
+  }
+});
+
+container.addEventListener('touchend', (target) => {
+  let path = firstTouch - target.changedTouches[0].clientX;
+
+  if (Math.abs(y - path) < w) {
+    gallery.style.transform = `translateX(${y - path}px)`;
+    y = y - path;
+  } else {
+    if (y > 0) {
+      gallery.style.transform = `translateX(${w}px)`;
+      y = w;
+    } else if (y < 0) {
+      gallery.style.transform = `translateX(${-w}px)`;
+      y = -w;
+    }
+  }
+  console.log(y);
+});
