@@ -114,14 +114,14 @@ if (!window.matchMedia('(pointer: coarse)').matches) {
   
     console.log(width);
 
-    if(target.clientX <= width * 0.3 && x > -1240){
+    if(target.clientX <= width * 0.3 && x < 1240){
       console.log('move to the left');
-      x -= 20;
+      x += 20;
       console.log(x);
       gallery.style.transform = `translateX(${x}px)`;
-    } else if(target.clientX > (width - width * 0.3) && x < 1240) {
+    } else if(target.clientX > (width - width * 0.3) && x > -1240) {
       console.log('move to the right');
-      x += 20;
+      x -= 20;
       console.log(x);
       gallery.style.transform = `translateX(${x}px)`;
     }
