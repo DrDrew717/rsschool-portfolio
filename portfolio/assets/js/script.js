@@ -71,6 +71,8 @@ let activeIndex = localStorage.getItem('activeAnswerIndex');
 if(activeIndex) {
   faqItems[Number(activeIndex)].lastElementChild.classList.add('shown-answer');
   faqItems[Number(activeIndex)].firstElementChild.querySelector('.faq-button-box .cross-line2').classList.add('cross-line-rotate');
+} else if (activeIndex === '') {
+  console.log('LocalStorage stores the closed state of all accordions!')
 } else {
   faqItems[0].lastElementChild.classList.add('shown-answer');
   faqItems[0].firstElementChild.querySelector('.faq-button-box .cross-line2').classList.add('cross-line-rotate');
@@ -93,7 +95,7 @@ faqItems.forEach((item, index) => {
     if(item.lastElementChild.classList.contains('shown-answer')){
       localStorage.setItem('activeAnswerIndex', index);
     } else {
-      localStorage.removeItem('activeAnswerIndex');
+      localStorage.setItem('activeAnswerIndex', '');
     }
   })
 })
