@@ -104,8 +104,9 @@ faqItems.forEach((item, index) => {
 
 const container = document.querySelector('.gallery-container');
 const gallery = document.querySelector('.gallery');
+console.log(container.clientWidth, gallery.clientWidth);
 
-let x = 0;
+let shift = 0;
 let isGalleryMove = false;
 let cursorPosition = 0;
 
@@ -113,20 +114,24 @@ function moveGallery() {
   if (!isGalleryMove) return;
 
   const width = container.clientWidth;
-  const z = (1440 - width) / 2;
+  let containerPadding = 0;
 
-  if (cursorPosition <= width * 0.3 && x < (1240 + z)) {
-    x += 3;
-    if (x > (1240 + z)) {
-      x = 1240 + z;
+  if (width < 1440) {
+    containerPadding = (1440 - width) / 2;
+  }
+
+  if (cursorPosition <= width * 0.3 && shift < (1240 + containerPadding)) {
+    shift += 3;
+    if (shift > (1240 + containerPadding)) {
+      shift = 1240 + containerPadding;
     };
-    gallery.style.transform = `translateX(${x}px)`;
-  } else if (cursorPosition > (width - width * 0.3) && x > (-1240 - z)) {
-    x -= 3;
-    if (x < (-1240 - z)) {
-      x = -1240 - z;
+    gallery.style.transform = `translateX(${shift}px)`;
+  } else if (cursorPosition > (width - width * 0.3) && shift > (-1240 - containerPadding)) {
+    shift -= 3;
+    if (shift < (-1240 - containerPadding)) {
+      shift = -1240 - containerPadding;
     };
-    gallery.style.transform = `translateX(${x}px)`;
+    gallery.style.transform = `translateX(${shift}px)`;
   } else {
     isGalleryMove = false;
   }
