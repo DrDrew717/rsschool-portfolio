@@ -1213,4 +1213,8 @@ p {
     color: inherit;
     background-color: inherit;
   }
+
+  .question-wrapper:hover .faq-button-box * {
+    background-color: var(--bg-light);
+  }
 }

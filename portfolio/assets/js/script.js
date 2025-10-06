@@ -72,7 +72,7 @@ if(activeIndex) {
   faqItems[Number(activeIndex)].lastElementChild.classList.add('shown-answer');
   faqItems[Number(activeIndex)].firstElementChild.querySelector('.faq-button-box .cross-line2').classList.add('cross-line-rotate');
 } else if (activeIndex === '') {
-  console.log('LocalStorage stores the closed state of all accordions!')
+  console.log('LocalStorage stores the closed state of all accordions! If you need default state of accordions open first answer or clean LocalStorage!')
 } else {
   faqItems[0].lastElementChild.classList.add('shown-answer');
   faqItems[0].firstElementChild.querySelector('.faq-button-box .cross-line2').classList.add('cross-line-rotate');
@@ -106,26 +106,46 @@ const container = document.querySelector('.gallery-container');
 const gallery = document.querySelector('.gallery');
 
 let x = 0;
-console.log(window.matchMedia('(pointer: coarse)').matches);
+let isGalleryMove = false;
+let cursorPosition = 0;
+
+function moveGallery() {
+  if (!isGalleryMove) return;
+
+  const width = container.clientWidth;
+  const z = (1440 - width) / 2;
+
+  if (cursorPosition <= width * 0.3 && x < (1240 + z)) {
+    x += 3;
+    if (x > (1240 + z)) {
+      x = 1240 + z;
+    };
+    gallery.style.transform = `translateX(${x}px)`;
+  } else if (cursorPosition > (width - width * 0.3) && x > (-1240 - z)) {
+    x -= 3;
+    if (x < (-1240 - z)) {
+      x = -1240 - z;
+    };
+    gallery.style.transform = `translateX(${x}px)`;
+  } else {
+    isGalleryMove = false;
+  }
+
+  requestAnimationFrame(moveGallery);
+}
 
 if (!window.matchMedia('(pointer: coarse)').matches) {
-  container.addEventListener('mousemove', (target) => {
-    let width = container.getBoundingClientRect().width;
-  
-    console.log(width);
-
-    if(target.clientX <= width * 0.3 && x < 1240){
-      console.log('move to the left');
-      x += 20;
-      console.log(x);
-      gallery.style.transform = `translateX(${x}px)`;
-    } else if(target.clientX > (width - width * 0.3) && x > -1240) {
-      console.log('move to the right');
-      x -= 20;
-      console.log(x);
-      gallery.style.transform = `translateX(${x}px)`;
+  container.addEventListener('mousemove', (event) => {
+    cursorPosition = event.clientX;
+    if (!isGalleryMove) {
+      isGalleryMove = true;
+      requestAnimationFrame(moveGallery);
     }
-  })
+  });
+
+  container.addEventListener('mouseleave', () => {
+    isGalleryMove = false;
+  });
 }
 
 /* for touch screens */
